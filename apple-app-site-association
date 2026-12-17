@@ -10,6 +10,16 @@
             "/": "/kanatae-app/nfc/staging/"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "749U79F98B.com.kanatake.app"
+        ],
+        "components": [
+          {
+            "/": "/kanatae-app/nfc/"
+          }
+        ]
       }
     ]
   }
